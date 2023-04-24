@@ -1,0 +1,32 @@
+# Video 1
+
+This is a DIY(Do It Yourself) video posted by the the channel called 'NHK World'. The video is named as DIY cardboard capsule toy machine, which is simple vending machine for toys. In the video they have used cardboard and plastic bottle and made necessary measurements of the toy ball and made a cut into the bottle to fit the ball inside. Then they created the main section using  two cardboard boxes. Layered them both, inserted the bottle to make the handle of the machine. Then made the exit  by building the slope. Then made the funnel with fins for the toy ball to move easily.  without making the toys stuck in the funnel. Then to showcase the toys balls present inside thy pasted a clear plastic sheet. lastly they made a storage unit for collecting the coins and made a cut in front  the box for inserting the coins.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
