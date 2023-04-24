@@ -2,3 +2,6 @@
 |-------|----------|----------------|-----------------------|
 |01| Chaitra Hegde |https://www.youtube.com/watch?v=bBb0YHlF7Fc&pp=ygUTZGl5IHZlbmRpbmcgbWFjaGluZQ%3D%3D| In this video, he has shown  how can you make chocolate vending machine from cardboard without dc motor at home. You cannot get a chocolate from this dispenser machine without a Rs. 10 coin.|
 |01|Chaitra Hegde | https://www.youtube.com/watch?v=ihR8wUWz7TU&t=33s&pp=ygUQdmVuZGluZyBtYWNoaW5lIA%3D%3D| Make candy dispenser and have fun eating gumball candies, chocolates, and sweets with our M&M machine. This DIY dispenser is easy to make and is one of the best coin-operated machines. |
+|02|Sanjana S Makanapur|https://youtu.be/BHQBsswUeT0|In this project we will learn how to make an Arduino based DIY vending machine. I will show you the entire process of build it, starting from cutting and assembling the MDF boards, to connecting all electronic parts together and writing the Arduino code.|
+|02|Sanjana S Makanapur|https://youtu.be/9ZLsjntFqM4| This same machine can be used for Sanitary pad vending also. This project can be made at a maximum cost of Rs.2000/. Only few components are needed to do this project. The materials used are 12v/2A adapter, Vending Motor ,Coin Selector,  Spring .|
+    
