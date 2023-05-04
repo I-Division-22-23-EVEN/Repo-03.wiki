@@ -1,4 +1,4 @@
-Activity-1[Weights to objectives]
+## Activity-1[Weights to objectives]
 | Objectives | weights |
 |-------------|---------|
 |Light Weight| 3|
@@ -8,7 +8,7 @@ Activity-1[Weights to objectives]
 |Vend medicines|9|
 
 
-Activity-2[Pugh chart]
+## Activity-2[Pugh chart]
 |Design objectives| weight |Design 1|Design 2|Design 3|Design 4|Design 5|
 |------------------|--------|-------|---------|---------|--------|---------|
 |Light Weight| 3|Datum|-|+|++|--|
