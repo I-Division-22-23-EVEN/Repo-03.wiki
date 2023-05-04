@@ -14,10 +14,13 @@ Activity 1
 
 
 
+
 Activity 2
 
 Function Tree
 ![Screenshot 2023-05-04 225657](https://user-images.githubusercontent.com/131092211/236283519-6c837634-1cbb-4185-95d2-58ff24a40155.png)
+
+
 
 
 
@@ -33,6 +36,9 @@ Morphological Chart
 |03    | Display the selected product          |glass front display  |led display            | digital display  | interactive touchscreen |
 |04    | Security of machine                   | remote monitoring   |alarm system           |locking mechanism | security cameras        |
 |05    | Store the medicines                   |open shelves         | gravity feed          |trays             | racks                   |
+
+
+
 
 
 Activity 4
