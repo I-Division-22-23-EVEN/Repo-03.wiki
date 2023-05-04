@@ -16,6 +16,6 @@ Activity-2[Pugh chart]
 |Compact size |5|Datum|--|-|-|--|
 |User friendly|7|Datum|+|-|++|+|
 |Vend medicines|9|Datum|++|+|++|+|
-|Score(+)|   |0|33|     |    |    |
-|Score(+)|  |0|-12|
-|Total|   |0|20|
+|Score(+)|  32 |0|24|20     | 43   |24    |
+|Score(+)|  0|0|-21|-12|-10|-16|
+|Total|   32|0|3|8|33|8|
