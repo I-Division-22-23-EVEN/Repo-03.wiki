@@ -1,4 +1,4 @@
-**Activity 1**
+## **Activity 1**
 
 |Sr No| From User Perspective| Functions from Designer Perspective|
 |-----|----------------------|------------------------------------|
@@ -15,21 +15,22 @@
 
 
 
-**Activity 2**
+## **Activity 2**
 
-Function Tree
-![Screenshot 2023-05-04 225657](https://user-images.githubusercontent.com/131092211/236283519-6c837634-1cbb-4185-95d2-58ff24a40155.png)
-
+## Function Tree
 
 
 
 
-**Activity 3**
-
-Morphological Chart
+![Screenshot 2023-05-05 154317](https://user-images.githubusercontent.com/131143914/236432114-fe85a260-71c2-466d-ab1b-ad638e682ef8.png)
 
 
-|Sr No | Subfunctions                          | Means 1             | Means 2               | Means 3          | Means 4                 |
+## **Activity 3**
+
+## Morphological Chart
+
+
+|Sl. No | Subfunctions                          | Means 1             | Means 2               | Means 3          | Means 4                 |
 |------|---------------------------------------|---------------------|-----------------------|------------------|-------------------------|
 |01    | Identify the selected product.        |IR Sensor            | Optical sensor        | Weight sensor    |RFID sensor              |
 |02    | Push the selected product             |Revolving Mechanism  |Conveyor belt          | Spring Mechanism | Robotic arm             |
@@ -41,9 +42,9 @@ Morphological Chart
 
 
 
-**Activity 4**
+## **Activity 4**
 
-Selection  of means for each concept
+## Selection  of means for each concept
 
 |Subfunctions                          | Concept 1               | Concept 2     | Concept 3             | Concept 4     | Concept 5       |
 |--------------------------------------|-------------------------|---------------|-----------------------|---------------|-----------------|
