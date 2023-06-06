@@ -51,7 +51,9 @@
 
 ![Screenshot 2023-06-06 134334](https://github.com/I-Division-22-23-EVEN/Repo-03/assets/131092211/67777052-9db6-4fd6-ab70-8c0904a31d71)
 
+5) Subsystem 5
 
+![Screenshot 2023-06-06 145705](https://github.com/I-Division-22-23-EVEN/Repo-03/assets/131092211/14510d4e-6b2a-4be3-9687-2cf86e33e322)
 
 # Flowcharts
 1)Flowchart of Subsystem-4 Rack and Pinion
@@ -81,7 +83,7 @@ Aurdino Mega 2560,IR sensor,Servo,Relay Module,Breadboard
 |02|Rack 1 | Foam Sheet | 300mm * 150mm * 10mm  (5mm thick) |Cutting|
 |03|Hollow Storage Cylindrical Tube | Fiber |150mm length,20mm radius| Cutting|
 |04|Servo Motor |
-|05|Bread Board||84mm * 56mm * 5mm |-|
+|05|Bread Board|-|84mm * 56mm * 5mm |-|
 |06|Rack 2|Foam Sheet|300mm * 150mm * 10mm (5mm thick)|Cutting|
 |07|Funnel|Foam Sheet||70mm * 60mm * 40mm |   Cutting|
 |08|Jumper Wires|10-15|-|-|
