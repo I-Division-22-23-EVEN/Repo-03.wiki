@@ -85,7 +85,7 @@ Aurdino Mega 2560,IR sensor,Servo,Relay Module,Breadboard
 |04|Servo Motor |
 |05|Bread Board|-|84mm * 56mm * 5mm |-|
 |06|Rack 2|Foam Sheet|300mm * 150mm * 10mm (5mm thick)|Cutting|
-|07|Funnel|Foam Sheet||70mm * 60mm * 40mm |   Cutting|
+|07|Funnel|Foam Sheet|70mm * 60mm * 40mm |   Cutting|
 |08|Jumper Wires|10-15|-|-|
 |09|Aurdino Board |Mega 2560|-|-|
 |10|Pinion|Fiber|50mm radius| Cutting|
